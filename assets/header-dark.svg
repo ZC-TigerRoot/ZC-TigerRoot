@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">TigerRoot · ZC-TigerRoot</title>
-  <desc id="d">Evidence-first data systems, LLM tooling and real-time graphics. A black hole with an accretion disk on the right.</desc>
+  <desc id="d">AI tooling, traceable data systems and real-time graphics. A black hole with an accretion disk on the right.</desc>
   <style>
     .tw { animation: tw 4s ease-in-out infinite; }
     .spin { animation: spin 9s linear infinite; }
@@ -132,8 +132,8 @@
     <text x="72" y="84" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="15" letter-spacing="2" fill="#f59e0b">// ZC-TigerRoot</text>
     <rect x="72" y="98" width="36" height="2" fill="#f59e0b"/>
     <text x="68" y="160" font-size="64" font-weight="700" letter-spacing="-1" fill="#f3f4f6">TigerRoot</text>
-    <text x="72" y="204" font-size="20" fill="#d1d5db">证据优先的数据系统 · LLM 工具链 · 实时图形</text>
-    <text x="72" y="234" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="14.5" fill="#6b7280">Evidence-first systems · LLM tooling · Real-time graphics</text>
+    <text x="72" y="204" font-size="20" fill="#d1d5db">AI 工具 · 可追溯的数据系统 · 实时图形</text>
+    <text x="72" y="234" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="14.5" fill="#6b7280">AI tooling · Traceable data systems · Real-time graphics</text>
     <text x="72" y="266" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" letter-spacing="1" fill="#4b5563">SINCE 2020  ·  BUILDING IN PUBLIC</text>
   </g>
 </svg>

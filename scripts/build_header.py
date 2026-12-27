@@ -56,7 +56,7 @@ def disk(extra=""):
 def render(name, t):
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
   <title id="t">TigerRoot · ZC-TigerRoot</title>
-  <desc id="d">Evidence-first data systems, LLM tooling and real-time graphics. A black hole with an accretion disk on the right.</desc>
+  <desc id="d">AI tooling, traceable data systems and real-time graphics. A black hole with an accretion disk on the right.</desc>
   <style>
     .tw {{ animation: tw 4s ease-in-out infinite; }}
     .spin {{ animation: spin 9s linear infinite; }}
@@ -109,8 +109,8 @@ def render(name, t):
     <text x="72" y="84" font-family="{MONO}" font-size="15" letter-spacing="2" fill="{t['accent']}">// ZC-TigerRoot</text>
     <rect x="72" y="98" width="36" height="2" fill="{t['accent']}"/>
     <text x="68" y="160" font-size="64" font-weight="700" letter-spacing="-1" fill="{t['title']}">TigerRoot</text>
-    <text x="72" y="204" font-size="20" fill="{t['body']}">证据优先的数据系统 · LLM 工具链 · 实时图形</text>
-    <text x="72" y="234" font-family="{MONO}" font-size="14.5" fill="{t['muted']}">Evidence-first systems · LLM tooling · Real-time graphics</text>
+    <text x="72" y="204" font-size="20" fill="{t['body']}">AI 工具 · 可追溯的数据系统 · 实时图形</text>
+    <text x="72" y="234" font-family="{MONO}" font-size="14.5" fill="{t['muted']}">AI tooling · Traceable data systems · Real-time graphics</text>
     <text x="72" y="266" font-family="{MONO}" font-size="12.5" letter-spacing="1" fill="{t['faint']}">SINCE 2020  ·  BUILDING IN PUBLIC</text>
   </g>
 </svg>
